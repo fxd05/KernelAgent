@@ -1,0 +1,12 @@
+strategy: greedy
+num_workers: 1
+strategy_config:
+  max_no_improvement: 1
+openai_model: gpt-5
+high_reasoning_effort: false
+benchmark_warmup: 3
+benchmark_repeat: 10
+divergence_threshold: 50.0
+sol_improvement_threshold: 5.0
+target_platform: cuda
+gpu_name: "NVIDIA RTX PRO 6000 Blackwell Server Edition"
